@@ -461,8 +461,6 @@ requirements.txt               versions used for local testing
 
 ---
 
-*AI assistance: Claude (Anthropic) was used through Claude Code to help write the code, run the experiments and draft this README; the authors directed the work.*
-
 ## AI disclosure
 
 We used generative AI to help write the codes and github repository.
